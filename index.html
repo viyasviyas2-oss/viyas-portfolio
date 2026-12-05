@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Viyas — Portfolio | Nandha College of Technology</title>
+    <meta
+      name="description"
+      content="Portfolio of Viyas — Engineering student at Nandha College of Technology building responsive full-stack web apps, AI tools, and scalable software projects."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <!-- Sticky Light Header -->
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand" aria-label="Viyas Home">
+          <span class="brand-mark" id="brand-monogram">V.</span>
+          <span class="brand-text">
+            <strong id="brand-name">Viyas</strong>
+            <span>Nandha College of Technology</span>
+          </span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Primary navigation">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#achievements">Achievements</a>
+          <a href="#skills">Skills</a>
+          <a href="#journey">Journey</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            class="btn btn-ghost btn-sm"
+            id="open-resume-btn"
+            title="Open printable resume view"
+          >
+            Resume
+          </button>
+          <button
+            type="button"
+            class="btn btn-outline btn-sm"
+            id="open-studio-btn"
+            title="Add or manage N projects and achievements"
+          >
+            + Add Item
+          </button>
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            id="mobile-menu-btn"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+          >
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Drawer Nav -->
+      <div class="mobile-nav" id="mobile-nav" hidden>
+        <div class="container mobile-nav-inner">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#achievements">Achievements</a>
+          <a href="#skills">Skills</a>
+          <a href="#journey">Journey</a>
+          <a href="#contact">Contact</a>
+          <div class="mobile-nav-actions">
+            <button type="button" class="btn btn-outline btn-sm" id="mobile-resume-btn">
+              View Resume
+            </button>
+            <button type="button" class="btn btn-primary btn-sm" id="mobile-studio-btn">
+              + Add Project / Achievement
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- Hero Section -->
+      <section class="hero-section" id="top">
+        <div class="hero-grid-bg" aria-hidden="true"></div>
+        <div class="container hero-layout">
+          <div class="hero-copy">
+            <div class="status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="hero-availability">Open to Internships &amp; Collaborative Projects</span>
+            </div>
+
+            <h1 class="hero-title">
+              Hi, I'm <span class="accent-text" id="hero-name">Viyas</span>.<br />
+              <span id="hero-headline">Crafting fast, thoughtful software &amp; scalable web products.</span>
+            </h1>
+
+            <p class="hero-subtitle" id="hero-tagline">
+              Computer Science &amp; Engineering student at Nandha College of Technology, focused on
+              full-stack web applications, practical AI tools, and clean user interfaces.
+            </p>
+
+            <div class="hero-cta-row">
+              <a href="#projects" class="btn btn-primary">
+                Explore Projects
+                <span aria-hidden="true">→</span>
+              </a>
+              <a href="#contact" class="btn btn-outline">Get in Touch</a>
+            </div>
+
+            <div class="hero-meta-links" id="hero-social-links"></div>
+          </div>
+
+          <!-- Profile & Live Stats Card -->
+          <aside class="hero-card" aria-label="Profile overview">
+            <div class="hero-card-top">
+              <div class="avatar-badge" aria-hidden="true">
+                <span id="avatar-initials">V</span>
+              </div>
+              <div>
+                <p class="card-kicker">Academic Profile</p>
+                <h2 class="card-name" id="card-fullname">Viyas</h2>
+                <p class="card-role" id="card-role">Full-Stack Developer &amp; Tech Builder</p>
+              </div>
+            </div>
+
+            <div class="college-box">
+              <span class="college-label">Institution</span>
+              <strong id="card-college">Nandha College of Technology</strong>
+              <span class="college-sub" id="card-degree">B.E. / B.Tech — Engineering &amp; Technology</span>
+            </div>
+
+            <div class="stats-grid">
+              <div class="stat-tile">
+                <strong class="stat-number" id="stat-projects">0</strong>
+                <span class="stat-label">Projects Built</span>
+              </div>
+              <div class="stat-tile">
+                <strong class="stat-number" id="stat-achievements">0</strong>
+                <span class="stat-label">Achievements</span>
+              </div>
+              <div class="stat-tile">
+                <strong class="stat-number" id="stat-skills">0</strong>
+                <span class="stat-label">Core Skills</span>
+              </div>
+              <div class="stat-tile">
+                <strong class="stat-number" id="stat-categories">0</strong>
+                <span class="stat-label">Domains</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- About & College Section -->
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="section-eyebrow">01 / About</p>
+              <h2 class="section-title">Engineering mindset, clean execution.</h2>
+            </div>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-story card">
+              <h3>About Me</h3>
+              <div id="about-paragraphs" class="prose"></div>
+
+              <div class="college-highlight-panel">
+                <div class="college-highlight-head">
+                  <span class="pill-tag">Education</span>
+                  <span class="mono-muted" id="about-college-period">2023 — 2027</span>
+                </div>
+                <h4 id="about-college-name">Nandha College of Technology</h4>
+                <p class="muted-text" id="about-college-degree">
+                  B.E. / B.Tech — Engineering &amp; Technology
+                </p>
+                <ul class="check-list" id="about-college-highlights"></ul>
+              </div>
+            </div>
+
+            <div class="focus-grid" id="focus-areas-grid"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section (Scalable for N items) -->
+      <section class="section section-tinted" id="projects">
+        <div class="container">
+          <div class="section-header section-header-wrap">
+            <div>
+              <p class="section-eyebrow">02 / Projects</p>
+              <h2 class="section-title">
+                Selected &amp; Scalable Work
+                <span class="count-badge" id="projects-total-badge">0</span>
+              </h2>
+              <p class="section-desc">
+                Built to scale seamlessly for any number of projects — search by technology, filter by
+                domain, or add new entries live.
+              </p>
+            </div>
+
+            <div class="section-header-actions">
+              <button type="button" class="btn btn-outline btn-sm" id="add-project-inline-btn">
+                + Add Project
+              </button>
+            </div>
+          </div>
+
+          <!-- Search + Filter Toolbar -->
+          <div class="toolbar">
+            <div class="search-box">
+              <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.3-4.3"></path>
+              </svg>
+              <input
+                type="search"
+                id="project-search"
+                placeholder="Search projects by title, stack (e.g. React, Python), or keyword..."
+                aria-label="Search projects"
+              />
+            </div>
+
+            <div class="filter-pills" id="project-filters" role="tablist" aria-label="Filter projects by category"></div>
+          </div>
+
+          <div class="results-bar">
+            <span id="project-results-count">Showing 0 projects</span>
+            <div class="results-controls">
+              <label class="sort-label">
+                Sort:
+                <select id="project-sort" aria-label="Sort projects">
+                  <option value="featured">Featured First</option>
+                  <option value="newest">Newest Year</option>
+                  <option value="title">A — Z</option>
+                </select>
+              </label>
+            </div>
+          </div>
+
+          <!-- Dynamic Projects Grid -->
+          <div class="projects-grid" id="projects-grid"></div>
+
+          <div class="empty-state card" id="projects-empty" hidden>
+            <p>No projects matched your search or filter.</p>
+            <button type="button" class="btn btn-outline btn-sm" id="reset-project-filters">
+              Reset Filters
+            </button>
+          </div>
+
+          <div class="load-more-wrap" id="projects-pagination" hidden>
+            <button type="button" class="btn btn-outline" id="projects-load-more">
+              Load More Projects
+            </button>
+            <button type="button" class="btn btn-ghost" id="projects-show-all">
+              Show All
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Achievements Section (Scalable for N items) -->
+      <section class="section" id="achievements">
+        <div class="container">
+          <div class="section-header section-header-wrap">
+            <div>
+              <p class="section-eyebrow">03 / Achievements</p>
+              <h2 class="section-title">
+                Achievements, Hackathons &amp; Milestones
+                <span class="count-badge" id="achievements-total-badge">0</span>
+              </h2>
+              <p class="section-desc">
+                Competitions, academic recognitions, certifications, and community contributions.
+              </p>
+            </div>
+            <div class="section-header-actions">
+              <button type="button" class="btn btn-outline btn-sm" id="add-achievement-inline-btn">
+                + Add Achievement
+              </button>
+            </div>
+          </div>
+
+          <div class="toolbar toolbar-compact">
+            <div class="filter-pills" id="achievement-filters" role="tablist" aria-label="Filter achievements"></div>
+            <span class="results-meta" id="achievement-results-count">Showing 0 items</span>
+          </div>
+
+          <div class="achievements-grid" id="achievements-grid"></div>
+
+          <div class="load-more-wrap" id="achievements-pagination" hidden>
+            <button type="button" class="btn btn-outline" id="achievements-load-more">
+              Load More Achievements
+            </button>
+            <button type="button" class="btn btn-ghost" id="achievements-show-all">
+              Show All
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section class="section section-tinted" id="skills">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="section-eyebrow">04 / Technical Toolkit</p>
+              <h2 class="section-title">Skills &amp; Technologies</h2>
+              <p class="section-desc">
+                Tools, languages, and frameworks I use to design, build, and ship software.
+              </p>
+            </div>
+          </div>
+
+          <div class="skills-grid" id="skills-grid"></div>
+        </div>
+      </section>
+
+      <!-- Journey / Timeline Section -->
+      <section class="section" id="journey">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="section-eyebrow">05 / Journey</p>
+              <h2 class="section-title">Education &amp; Experience</h2>
+            </div>
+          </div>
+
+          <div class="timeline" id="journey-timeline"></div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section class="section section-tinted" id="contact">
+        <div class="container">
+          <div class="contact-layout">
+            <div class="contact-info">
+              <p class="section-eyebrow">06 / Contact</p>
+              <h2 class="section-title">Let's build something meaningful together.</h2>
+              <p class="section-desc">
+                Looking for an engineering intern, hackathon teammate, or full-stack collaborator?
+                Drop a message or reach out directly.
+              </p>
+
+              <div class="contact-direct-card card">
+                <div class="contact-row">
+                  <div>
+                    <span class="contact-label">Email</span>
+                    <strong id="contact-email-text">viyas.dev@example.com</strong>
+                  </div>
+                  <button type="button" class="btn btn-outline btn-sm" id="copy-email-btn">
+                    Copy
+                  </button>
+                </div>
+                <div class="contact-row">
+                  <div>
+                    <span class="contact-label">College</span>
+                    <strong id="contact-college-text">Nandha College of Technology</strong>
+                  </div>
+                  <span class="pill-tag" id="contact-location-text">Tamil Nadu, India</span>
+                </div>
+              </div>
+
+              <div class="contact-socials" id="contact-socials"></div>
+            </div>
+
+            <form class="contact-form card" id="contact-form" novalidate>
+              <h3>Send a Quick Message</h3>
+              <div class="form-row">
+                <label for="sender-name">Your Name</label>
+                <input type="text" id="sender-name" name="name" placeholder="e.g. Aarav Kumar" required />
+              </div>
+              <div class="form-row">
+                <label for="sender-email">Email Address</label>
+                <input type="email" id="sender-email" name="email" placeholder="you@company.com" required />
+              </div>
+              <div class="form-row">
+                <label for="sender-message">Message</label>
+                <textarea
+                  id="sender-message"
+                  name="message"
+                  rows="4"
+                  placeholder="Tell me about the project, role, or collaboration..."
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+              <p class="form-hint" id="contact-form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>
+          Designed &amp; built for <strong id="footer-name">Viyas</strong> ·
+          <span id="footer-college">Nandha College of Technology</span>
+        </p>
+        <div class="footer-links">
+          <a href="#top">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Project Detail Modal -->
+    <div class="modal-backdrop" id="project-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-project-title">
+      <div class="modal-dialog card">
+        <div class="modal-header">
+          <div>
+            <span class="pill-tag" id="modal-project-category">Category</span>
+            <span class="mono-muted" id="modal-project-year">2026</span>
+          </div>
+          <button type="button" class="icon-close-btn" id="close-project-modal" aria-label="Close project details">
+            ✕
+          </button>
+        </div>
+        <h3 class="modal-title" id="modal-project-title">Project Title</h3>
+        <p class="modal-summary" id="modal-project-description"></p>
+
+        <div class="modal-metric-bar" id="modal-project-metric-wrap">
+          <span class="metric-label">Impact / Metric</span>
+          <strong id="modal-project-metric"></strong>
+        </div>
+
+        <div class="modal-section">
+          <h4>Key Highlights</h4>
+          <ul class="check-list" id="modal-project-highlights"></ul>
+        </div>
+
+        <div class="modal-section">
+          <h4>Tech Stack</h4>
+          <div class="tag-list" id="modal-project-tech"></div>
+        </div>
+
+        <div class="modal-footer-actions" id="modal-project-links"></div>
+      </div>
+    </div>
+
+    <!-- Interactive Portfolio Studio Drawer (Add N Projects & Achievements) -->
+    <div class="drawer-backdrop" id="studio-drawer" hidden role="dialog" aria-modal="true" aria-labelledby="studio-title">
+      <div class="drawer-panel">
+        <div class="drawer-header">
+          <div>
+            <p class="section-eyebrow">Portfolio Studio</p>
+            <h3 id="studio-title">Add Projects &amp; Achievements</h3>
+          </div>
+          <button type="button" class="icon-close-btn" id="close-studio-btn" aria-label="Close studio">
+            ✕
+          </button>
+        </div>
+
+        <div class="drawer-tabs" role="tablist">
+          <button type="button" class="drawer-tab active" data-studio-tab="project">
+            + New Project
+          </button>
+          <button type="button" class="drawer-tab" data-studio-tab="achievement">
+            + New Achievement
+          </button>
+          <button type="button" class="drawer-tab" data-studio-tab="export">
+            Export / Reset
+          </button>
+        </div>
+
+        <div class="drawer-body">
+          <!-- Add Project Form -->
+          <form id="studio-project-form" class="studio-form">
+            <div class="form-row">
+              <label for="sp-title">Project Title *</label>
+              <input type="text" id="sp-title" required placeholder="e.g. Smart Attendance Scanner" />
+            </div>
+            <div class="form-two-col">
+              <div class="form-row">
+                <label for="sp-category">Category *</label>
+                <input type="text" id="sp-category" required placeholder="Web App, AI / ML, Systems..." value="Web App" />
+              </div>
+              <div class="form-row">
+                <label for="sp-year">Year *</label>
+                <input type="text" id="sp-year" required value="2026" />
+              </div>
+            </div>
+            <div class="form-row">
+              <label for="sp-summary">Short Summary *</label>
+              <textarea id="sp-summary" rows="2" required placeholder="One-sentence pitch of what it solves..."></textarea>
+            </div>
+            <div class="form-row">
+              <label for="sp-tech">Tech Stack (comma separated)</label>
+              <input type="text" id="sp-tech" placeholder="React, Node.js, PostgreSQL" />
+            </div>
+            <div class="form-row">
+              <label for="sp-highlights">Highlights (one per line)</label>
+              <textarea id="sp-highlights" rows="3" placeholder="Built responsive dashboard&#10;Reduced load time by 40%"></textarea>
+            </div>
+            <div class="form-two-col">
+              <div class="form-row">
+                <label for="sp-metric">Metric / Impact</label>
+                <input type="text" id="sp-metric" placeholder="e.g. 500+ users" />
+              </div>
+              <div class="form-row">
+                <label for="sp-repo">GitHub / Live URL</label>
+                <input type="url" id="sp-repo" placeholder="https://github.com/..." />
+              </div>
+            </div>
+            <label class="checkbox-row">
+              <input type="checkbox" id="sp-featured" />
+              <span>Mark as Featured Project</span>
+            </label>
+            <button type="submit" class="btn btn-primary btn-full">Add Project to Portfolio</button>
+          </form>
+
+          <!-- Add Achievement Form -->
+          <form id="studio-achievement-form" class="studio-form" hidden>
+            <div class="form-row">
+              <label for="sa-title">Achievement Title *</label>
+              <input type="text" id="sa-title" required placeholder="e.g. Winner — State Coding Hackathon" />
+            </div>
+            <div class="form-two-col">
+              <div class="form-row">
+                <label for="sa-category">Category *</label>
+                <input type="text" id="sa-category" required value="Hackathons" placeholder="Hackathons, Awards, Certifications..." />
+              </div>
+              <div class="form-row">
+                <label for="sa-year">Year *</label>
+                <input type="text" id="sa-year" required value="2026" />
+              </div>
+            </div>
+            <div class="form-two-col">
+              <div class="form-row">
+                <label for="sa-issuer">Issuer / Event *</label>
+                <input type="text" id="sa-issuer" required placeholder="e.g. Nandha College of Technology" />
+              </div>
+              <div class="form-row">
+                <label for="sa-badge">Badge Label</label>
+                <input type="text" id="sa-badge" placeholder="Winner, Certified, Rank #1" />
+              </div>
+            </div>
+            <div class="form-row">
+              <label for="sa-desc">Description *</label>
+              <textarea id="sa-desc" rows="3" required placeholder="Brief context and outcome..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Add Achievement to Portfolio</button>
+          </form>
+
+          <!-- Export / Reset Tab -->
+          <div id="studio-export-pane" class="studio-export-pane" hidden>
+            <p class="muted-text">
+              Items added in this browser are saved automatically in <code>localStorage</code>. To
+              make them permanent across deployments, export an updated <code>data.js</code> file
+              and replace the one in your folder.
+            </p>
+            <div class="export-actions">
+              <button type="button" class="btn btn-primary btn-full" id="download-datajs-btn">
+                Download Updated data.js
+              </button>
+              <button type="button" class="btn btn-outline btn-full" id="reset-local-data-btn">
+                Reset Custom Browser Additions
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Printable Resume Modal -->
+    <div class="modal-backdrop" id="resume-modal" hidden role="dialog" aria-modal="true" aria-labelledby="resume-modal-title">
+      <div class="modal-dialog modal-dialog-wide card">
+        <div class="modal-header no-print">
+          <h3 id="resume-modal-title">Resume Preview</h3>
+          <div class="resume-modal-actions">
+            <button type="button" class="btn btn-primary btn-sm" id="print-resume-btn">
+              Print / Save PDF
+            </button>
+            <button type="button" class="icon-close-btn" id="close-resume-modal" aria-label="Close resume">
+              ✕
+            </button>
+          </div>
+        </div>
+        <div class="resume-sheet" id="resume-sheet"></div>
+      </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
